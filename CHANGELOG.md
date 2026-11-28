@@ -1,6 +1,6 @@
 # Changelog
 
-## Sin publicar
+## 0.4.0 · 2026-11-22
 
 - `discover`, con lo que dice la investigación de `material/investigacion-sdd-requisitos.md`:
   - cada ronda empieza diciendo con otras palabras lo entendido de cada respuesta;
